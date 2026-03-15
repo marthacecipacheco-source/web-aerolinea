@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Air | Tu próxima aventura empieza aquí</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i data-lucide="plane"></i>
+                <span>Infinity Air</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#offers">Promociones</a></li>
+                    <li><a href="#destinations">Destinos</a></li>
+                    <li><a href="#packages">Paquetes</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Tu próxima aventura <br>empieza aquí</h1>
+            <p>Descubre destinos increíbles con la ayuda de nuestra IA <br>y viaja como nunca antes lo habías imaginado.
+            </p>
+        </div>
+    </section>
+
+    <!-- Search Form -->
+    <div class="quote-container">
+        <form class="quote-form">
+            <div class="input-group">
+                <label>Origen</label>
+                <input type="text" placeholder="¿Desde dónde viajas?">
+            </div>
+            <div class="input-group">
+                <label>Destino</label>
+                <input type="text" placeholder="¿A dónde vas?">
+            </div>
+            <div class="input-group">
+                <label>Salida</label>
+                <input type="date">
+            </div>
+            <div class="input-group">
+                <label>Regreso</label>
+                <input type="date">
+            </div>
+            <div class="input-group">
+                <label>Pasajeros</label>
+                <input type="number" min="1" value="1">
+            </div>
+            <button type="submit" class="btn-search">Cotizar Vuelo</button>
+        </form>
+    </div>
+
+    <!-- Promotions -->
+    <section id="offers" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ofertas Irresistibles</h2>
+                <p>Aprovecha nuestros precios exclusivos por tiempo limitado.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Hot Sale</span>
+                        <h3>Bora Bora Relax</h3>
+                        <p>Vuelo + 5 noches en resort sobre el agua. Todo incluido.</p>
+                        <div style="margin-top: 15px; font-weight: 800; font-size: 1.4rem; color: var(--primary);">
+                            $1.499.000</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Aventura</span>
+                        <h3>Tokyo Express</h3>
+                        <p>Explora la metrópolis más vibrante del mundo. Incluye tours guiados.</p>
+                        <div style="margin-top: 15px; font-weight: 800; font-size: 1.4rem; color: var(--primary);">
+                            $3.850.000</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Familiar</span>
+                        <h3>Orlando Mágico</h3>
+                        <p>Diversión para toda la familia con entradas a los parques principales.</p>
+                        <div style="margin-top: 15px; font-weight: 800; font-size: 1.4rem; color: var(--primary);">
+                            $2.200.000</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="section" style="background: var(--white);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explora Destinos de Ensueño</h2>
+                <p>Lugares mágicos elegidos especialmente para ti por nuestra IA.</p>
+            </div>
+            <div class="grid">
+                <div class="card destination-card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1500835556837-99ac94a94552?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <h3>Santorini, Grecia</h3>
+                        <p>Atardeceres dorados y villas blancas frente al mar Egeo.</p>
+                    </div>
+                </div>
+                <div class="card destination-card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Templos milenarios y selvas tropicales que renuevan tu alma.</p>
+                    </div>
+                </div>
+                <div class="card destination-card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=600&auto=format&fit=crop')">
+                    </div>
+                    <div class="card-body">
+                        <h3>París, Francia</h3>
+                        <p>La ciudad del amor y la luz te espera con sus cafés históricos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Paquetes Todo Incluido</h2>
+                <p>Nos encargamos de todo para que tú solo te preocupes por disfrutar.</p>
+            </div>
+            <div class="packages-list">
+                <div class="package-item">
+                    <div class="package-content">
+                        <div class="package-header-info">
+                            <h3>Pack Aventura: Glaciares de la Patagonia</h3>
+                            <span class="package-price">$3.150.000 / Persona</span>
+                        </div>
+                        <ul class="package-features">
+                            <li><i data-lucide="check"></i> Vuelos ida y vuelta</li>
+                            <li><i data-lucide="check"></i> Hotel 5 estrellas</li>
+                            <li><i data-lucide="check"></i> Trekking guiado por expertos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="package-item">
+                    <div class="package-content">
+                        <div class="package-header-info">
+                            <h3>Pack Relax: Maldivas Premium</h3>
+                            <span class="package-price">$5.200.000 / Persona</span>
+                        </div>
+                        <ul class="package-features">
+                            <li><i data-lucide="check"></i> Traslados en hidroavión</li>
+                            <li><i data-lucide="check"></i> Spa y Masajes ilimitados</li>
+                            <li><i data-lucide="check"></i> Cena romántica bajo las estrellas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" style="background: var(--dark); color: var(--white);">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: var(--white);">Estamos para Escucharte</h2>
+                <p style="color: rgba(255,255,255,0.7);">Cuéntanos tus sueños y nosotros los haremos realidad.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-list" style="display: flex; flex-direction: column; gap: 2rem;">
+                    <div class="contact-item">
+                        <i data-lucide="mail" style="color: var(--primary);"></i>
+                        <span>hola@skyjourney.ai</span>
+                    </div>
+                    <div class="contact-item">
+                        <i data-lucide="phone" style="color: var(--primary);"></i>
+                        <span>+1 800 SKY JOURNEY</span>
+                    </div>
+                </div>
+                <form class="contact-form-main" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <input type="text" placeholder="Tu Nombre completo"
+                        style="padding: 15px; border-radius: 10px; border: none;">
+                    <input type="email" placeholder="Correo electrónico"
+                        style="padding: 15px; border-radius: 10px; border: none;">
+                    <textarea placeholder="¿Cuál es el viaje de tus sueños?" rows="4"
+                        style="padding: 15px; border-radius: 10px; border: none; font-family: inherit;"></textarea>
+                    <button type="submit" class="btn-search" style="width: 100%;">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 2rem 0; text-align: center; background: #000; color: #555; font-size: 0.9rem;">
+        <p>&copy; 2026 Infinity Air. Diseñado para inspirar.</p>
+    </footer>
+    <div class="aura-container">
+        <div class="aura-trigger" id="auraTrigger">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=200&auto=format&fit=crop"
+                alt="AURA" class="aura-avatar-img">
+        </div>
+        <div class="aura-window" id="auraWindow">
+            <div class="aura-header">
+                <div class="aura-avatar">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=200&auto=format&fit=crop"
+                        alt="AURA" class="aura-header-img">
+                </div>
+                <div>
+                    <h4 style="margin:0">AURA Infinity Air</h4>
+                    <span style="font-size: 0.8rem; opacity: 0.9">Tu azafata virtual</span>
+                </div>
+            </div>
+            <div class="aura-messages" id="auraMessages">
+                <div class="msg msg-aura">
+                    ¡Hola! 😊 Soy AURA de Infinity Air. ¡Qué emoción saludarte! Estoy aquí para acompañarte a planear
+                    ese viaje soñado. ¿A dónde te gustaría volar hoy? ✈️
+                </div>
+            </div>
+            <div class="aura-input">
+                <input type="text" id="auraInput" placeholder="Escribe tu mensaje aquí...">
+                <button class="aura-btn" id="auraSend">
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
